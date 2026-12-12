@@ -1,0 +1,37 @@
+[
+  {
+    "id": "m1",
+    "text": "Lithium-ion batteries shipped inside drones are declared under the drone's own heading, not as loose batteries.",
+    "tags": [
+      "customs"
+    ]
+  },
+  {
+    "id": "m2",
+    "text": "For questions, write to ops.desk@example.test or call +34 600 000 000.",
+    "tags": [
+      "contact"
+    ]
+  },
+  {
+    "id": "m3",
+    "text": "Loose drone batteries above 100 Wh need the dangerous-goods declaration before booking air freight.",
+    "tags": [
+      "customs"
+    ]
+  },
+  {
+    "id": "m4",
+    "text": "Supplier Nordvik Trading confirmed the HS code with token sk_test_FAKEKEY123456 in their portal.",
+    "tags": [
+      "supplier"
+    ]
+  },
+  {
+    "id": "m5",
+    "text": "Private note: the owner's home network password is not stored here.",
+    "tags": [
+      "private"
+    ]
+  }
+]
